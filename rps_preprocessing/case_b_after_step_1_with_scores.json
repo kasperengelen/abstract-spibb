@@ -1,0 +1,5116 @@
+[
+    {
+        "c": [
+            {
+                "id": 0,
+                "succ": [
+                    {
+                        "id": 1,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 2,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 3,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 1,
+                "succ": [
+                    {
+                        "id": 4,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 5,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 6,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "succ": [
+                    {
+                        "id": 7,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 8,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 9,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 0,
+        "lab": [
+            "init",
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 3,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 17,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 1,
+        "lab": [
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 6,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 19,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 7,
+                "succ": [
+                    {
+                        "id": 14,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 20,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 8,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 21,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 2,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 9,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 22,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 10,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 23,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 11,
+                "succ": [
+                    {
+                        "id": 17,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 24,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 3,
+        "lab": [
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 12,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 22,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 13,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 23,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 14,
+                "succ": [
+                    {
+                        "id": 17,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 24,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 4,
+        "lab": [
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 15,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 16,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 17,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 17,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 5,
+        "lab": [
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 18,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 19,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 19,
+                "succ": [
+                    {
+                        "id": 14,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 20,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 20,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 21,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 6,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 21,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 19,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 22,
+                "succ": [
+                    {
+                        "id": 14,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 20,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 23,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 21,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 7,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 24,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 22,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 25,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 23,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 26,
+                "succ": [
+                    {
+                        "id": 17,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 24,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 8,
+        "lab": [
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 27,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 28,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 29,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 17,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 9,
+        "lab": [
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 30,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 31,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 32,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 32,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 10,
+        "lab": [
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 33,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 34,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 35,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 11,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 36,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 37,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 38,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 12,
+        "lab": [
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 39,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 40,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 41,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 13,
+        "lab": [
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 42,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 43,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 44,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 32,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 14,
+        "lab": [
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 45,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 46,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 47,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 15,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 48,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 49,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 50,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 16,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 51,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 52,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 53,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 17,
+        "lab": [
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 54,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 55,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 56,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 32,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 18,
+        "lab": [
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 57,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 40,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 58,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 41,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 59,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 42,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 19,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 60,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 40,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 61,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 41,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 62,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 42,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 20,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 63,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 40,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 64,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 41,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 65,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 42,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 21,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 66,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 43,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 67,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 44,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 68,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 45,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 22,
+        "lab": [
+            "most_recent_rock",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 69,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 43,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 70,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 44,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 71,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 45,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 23,
+        "lab": [
+            "most_recent_paper",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 72,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 43,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 73,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 44,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 74,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 45,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 24,
+        "lab": [
+            "most_recent_scissors",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 75,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 47,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 48,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 76,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 50,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 51,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 77,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 53,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 25,
+        "lab": [
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 78,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 47,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 55,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 79,
+                "succ": [
+                    {
+                        "id": 50,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 51,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 56,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 80,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 57,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 26,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 81,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 48,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 58,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 82,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 50,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 59,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 83,
+                "succ": [
+                    {
+                        "id": 53,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 60,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 27,
+        "lab": [
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 84,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 48,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 58,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 85,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 50,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 59,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 86,
+                "succ": [
+                    {
+                        "id": 53,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 60,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 28,
+        "lab": [
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 87,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 47,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 48,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 88,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 50,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 51,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 89,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 53,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 29,
+        "lab": [
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 90,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 47,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 55,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 91,
+                "succ": [
+                    {
+                        "id": 50,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 51,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 56,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 92,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 57,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 30,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 93,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 47,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 55,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 94,
+                "succ": [
+                    {
+                        "id": 50,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 51,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 56,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 95,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 57,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 31,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 96,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 48,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 58,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 97,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 50,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 59,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 98,
+                "succ": [
+                    {
+                        "id": 53,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 60,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 32,
+        "lab": [
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 99,
+                "succ": [
+                    {
+                        "id": 46,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 47,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 48,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 100,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 50,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 51,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 101,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 53,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 54,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 33,
+        "lab": [
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 102,
+                "succ": [
+                    {
+                        "id": 47,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 55,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 61,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 103,
+                "succ": [
+                    {
+                        "id": 51,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 56,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 62,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 104,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 57,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 63,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 34,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 105,
+                "succ": [
+                    {
+                        "id": 47,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 55,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 61,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 106,
+                "succ": [
+                    {
+                        "id": 51,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 56,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 62,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 107,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 57,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 63,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 35,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 108,
+                "succ": [
+                    {
+                        "id": 47,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 55,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 61,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 109,
+                "succ": [
+                    {
+                        "id": 51,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 56,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 62,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 110,
+                "succ": [
+                    {
+                        "id": 52,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 57,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 63,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 36,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 111,
+                "succ": [
+                    {
+                        "id": 48,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 58,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 64,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 112,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 59,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 65,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 113,
+                "succ": [
+                    {
+                        "id": 53,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 60,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 66,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 37,
+        "lab": [
+            "most_recent_rock",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 114,
+                "succ": [
+                    {
+                        "id": 48,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 58,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 64,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 115,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 59,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 65,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 116,
+                "succ": [
+                    {
+                        "id": 53,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 60,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 66,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 38,
+        "lab": [
+            "most_recent_paper",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 117,
+                "succ": [
+                    {
+                        "id": 48,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 58,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 64,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 118,
+                "succ": [
+                    {
+                        "id": 49,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 59,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 65,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 119,
+                "succ": [
+                    {
+                        "id": 53,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 60,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 66,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 39,
+        "lab": [
+            "most_recent_scissors",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 120,
+                "succ": [
+                    {
+                        "id": 55,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 61,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 67,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 121,
+                "succ": [
+                    {
+                        "id": 56,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 62,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 68,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 122,
+                "succ": [
+                    {
+                        "id": 57,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 63,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 69,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 40,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 123,
+                "succ": [
+                    {
+                        "id": 55,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 61,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 67,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 124,
+                "succ": [
+                    {
+                        "id": 56,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 62,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 68,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 125,
+                "succ": [
+                    {
+                        "id": 57,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 63,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 69,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 41,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 126,
+                "succ": [
+                    {
+                        "id": 55,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 61,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 67,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 127,
+                "succ": [
+                    {
+                        "id": 56,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 62,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 68,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 128,
+                "succ": [
+                    {
+                        "id": 57,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 63,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 69,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 42,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 129,
+                "succ": [
+                    {
+                        "id": 58,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 64,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 70,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 130,
+                "succ": [
+                    {
+                        "id": 59,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 65,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 71,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 131,
+                "succ": [
+                    {
+                        "id": 60,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 66,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 72,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 43,
+        "lab": [
+            "most_recent_rock",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 132,
+                "succ": [
+                    {
+                        "id": 58,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 64,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 70,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 133,
+                "succ": [
+                    {
+                        "id": 59,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 65,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 71,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 134,
+                "succ": [
+                    {
+                        "id": 60,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 66,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 72,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 44,
+        "lab": [
+            "most_recent_paper",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 135,
+                "succ": [
+                    {
+                        "id": 58,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 64,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 70,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 136,
+                "succ": [
+                    {
+                        "id": 59,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 65,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 71,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 137,
+                "succ": [
+                    {
+                        "id": 60,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 66,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 72,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 45,
+        "lab": [
+            "most_recent_scissors",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 138,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 74,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 75,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 139,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 77,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 78,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 140,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 80,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 46,
+        "lab": [
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 141,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 74,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 82,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 142,
+                "succ": [
+                    {
+                        "id": 77,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 78,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 83,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 143,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 84,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 47,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 144,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 75,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 85,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 145,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 77,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 86,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 146,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 87,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 48,
+        "lab": [
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 147,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 75,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 85,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 148,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 77,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 86,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 149,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 87,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 49,
+        "lab": [
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 150,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 74,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 75,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 151,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 77,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 78,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 152,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 80,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 50,
+        "lab": [
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 153,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 74,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 82,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 154,
+                "succ": [
+                    {
+                        "id": 77,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 78,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 83,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 155,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 84,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 51,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 156,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 74,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 82,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 157,
+                "succ": [
+                    {
+                        "id": 77,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 78,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 83,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 158,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 84,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 52,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 159,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 75,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 85,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 160,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 77,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 86,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 161,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 87,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 53,
+        "lab": [
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 162,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 74,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 75,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 163,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 77,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 78,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 164,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 80,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 81,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 54,
+        "lab": [
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 165,
+                "succ": [
+                    {
+                        "id": 74,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 82,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 88,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 166,
+                "succ": [
+                    {
+                        "id": 78,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 83,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 89,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 167,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 84,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 90,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 55,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 168,
+                "succ": [
+                    {
+                        "id": 74,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 82,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 88,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 169,
+                "succ": [
+                    {
+                        "id": 78,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 83,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 89,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 170,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 84,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 90,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 56,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 171,
+                "succ": [
+                    {
+                        "id": 74,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 82,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 88,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 172,
+                "succ": [
+                    {
+                        "id": 78,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 83,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 89,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 173,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 84,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 90,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 57,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 174,
+                "succ": [
+                    {
+                        "id": 75,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 85,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 91,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 175,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 86,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 92,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 176,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 87,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 93,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 58,
+        "lab": [
+            "most_recent_rock",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 177,
+                "succ": [
+                    {
+                        "id": 75,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 85,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 91,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 178,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 86,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 92,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 179,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 87,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 93,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 59,
+        "lab": [
+            "most_recent_paper",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 180,
+                "succ": [
+                    {
+                        "id": 75,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 85,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 91,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 181,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 86,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 92,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 182,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 87,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 93,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 60,
+        "lab": [
+            "most_recent_scissors",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 183,
+                "succ": [
+                    {
+                        "id": 82,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 88,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 94,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 184,
+                "succ": [
+                    {
+                        "id": 83,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 89,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 95,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 185,
+                "succ": [
+                    {
+                        "id": 84,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 90,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 96,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 61,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 186,
+                "succ": [
+                    {
+                        "id": 82,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 88,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 94,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 187,
+                "succ": [
+                    {
+                        "id": 83,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 89,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 95,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 188,
+                "succ": [
+                    {
+                        "id": 84,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 90,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 96,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 62,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 189,
+                "succ": [
+                    {
+                        "id": 82,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 88,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 94,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 190,
+                "succ": [
+                    {
+                        "id": 83,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 89,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 95,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 191,
+                "succ": [
+                    {
+                        "id": 84,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 90,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 96,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 63,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 192,
+                "succ": [
+                    {
+                        "id": 85,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 91,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 97,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 193,
+                "succ": [
+                    {
+                        "id": 86,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 92,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 98,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 194,
+                "succ": [
+                    {
+                        "id": 87,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 93,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 99,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 64,
+        "lab": [
+            "most_recent_rock",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 195,
+                "succ": [
+                    {
+                        "id": 85,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 91,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 97,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 196,
+                "succ": [
+                    {
+                        "id": 86,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 92,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 98,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 197,
+                "succ": [
+                    {
+                        "id": 87,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 93,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 99,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 65,
+        "lab": [
+            "most_recent_paper",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 198,
+                "succ": [
+                    {
+                        "id": 85,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 91,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 97,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 199,
+                "succ": [
+                    {
+                        "id": 86,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 92,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 98,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 200,
+                "succ": [
+                    {
+                        "id": 87,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 93,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 99,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 66,
+        "lab": [
+            "most_recent_scissors",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 201,
+                "succ": [
+                    {
+                        "id": 88,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 94,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 100,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 202,
+                "succ": [
+                    {
+                        "id": 89,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 95,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 101,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 203,
+                "succ": [
+                    {
+                        "id": 90,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 96,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 102,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 67,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_4"
+        ],
+        "score": -4
+    },
+    {
+        "c": [
+            {
+                "id": 204,
+                "succ": [
+                    {
+                        "id": 88,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 94,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 100,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 205,
+                "succ": [
+                    {
+                        "id": 89,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 95,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 101,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 206,
+                "succ": [
+                    {
+                        "id": 90,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 96,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 102,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 68,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_4"
+        ],
+        "score": -4
+    },
+    {
+        "c": [
+            {
+                "id": 207,
+                "succ": [
+                    {
+                        "id": 88,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 94,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 100,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 208,
+                "succ": [
+                    {
+                        "id": 89,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 95,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 101,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 209,
+                "succ": [
+                    {
+                        "id": 90,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 96,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 102,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 69,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_4"
+        ],
+        "score": -4
+    },
+    {
+        "c": [
+            {
+                "id": 210,
+                "succ": [
+                    {
+                        "id": 91,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 97,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 103,
+                        "prob": "pScissorsAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 211,
+                "succ": [
+                    {
+                        "id": 92,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 98,
+                        "prob": "pPaperAfterRock"
+                    },
+                    {
+                        "id": 104,
+                        "prob": "pRockAfterRock"
+                    }
+                ]
+            },
+            {
+                "id": 212,
+                "succ": [
+                    {
+                        "id": 93,
+                        "prob": "pRockAfterRock"
+                    },
+                    {
+                        "id": 99,
+                        "prob": "pScissorsAfterRock"
+                    },
+                    {
+                        "id": 105,
+                        "prob": "pPaperAfterRock"
+                    }
+                ]
+            }
+        ],
+        "id": 70,
+        "lab": [
+            "most_recent_rock",
+            "score_4"
+        ],
+        "score": 4
+    },
+    {
+        "c": [
+            {
+                "id": 213,
+                "succ": [
+                    {
+                        "id": 91,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 97,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 103,
+                        "prob": "pScissorsAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 214,
+                "succ": [
+                    {
+                        "id": 92,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 98,
+                        "prob": "pPaperAfterPaper"
+                    },
+                    {
+                        "id": 104,
+                        "prob": "pRockAfterPaper"
+                    }
+                ]
+            },
+            {
+                "id": 215,
+                "succ": [
+                    {
+                        "id": 93,
+                        "prob": "pRockAfterPaper"
+                    },
+                    {
+                        "id": 99,
+                        "prob": "pScissorsAfterPaper"
+                    },
+                    {
+                        "id": 105,
+                        "prob": "pPaperAfterPaper"
+                    }
+                ]
+            }
+        ],
+        "id": 71,
+        "lab": [
+            "most_recent_paper",
+            "score_4"
+        ],
+        "score": 4
+    },
+    {
+        "c": [
+            {
+                "id": 216,
+                "succ": [
+                    {
+                        "id": 91,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 97,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 103,
+                        "prob": "pScissorsAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 217,
+                "succ": [
+                    {
+                        "id": 92,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 98,
+                        "prob": "pPaperAfterScissors"
+                    },
+                    {
+                        "id": 104,
+                        "prob": "pRockAfterScissors"
+                    }
+                ]
+            },
+            {
+                "id": 218,
+                "succ": [
+                    {
+                        "id": 93,
+                        "prob": "pRockAfterScissors"
+                    },
+                    {
+                        "id": 99,
+                        "prob": "pScissorsAfterScissors"
+                    },
+                    {
+                        "id": 105,
+                        "prob": "pPaperAfterScissors"
+                    }
+                ]
+            }
+        ],
+        "id": 72,
+        "lab": [
+            "most_recent_scissors",
+            "score_4"
+        ],
+        "score": 4
+    },
+    {
+        "c": [
+            {
+                "id": 219,
+                "succ": [
+                    {
+                        "id": 73,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 73,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 220,
+                "succ": [
+                    {
+                        "id": 74,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 74,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 221,
+                "succ": [
+                    {
+                        "id": 75,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 75,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 222,
+                "succ": [
+                    {
+                        "id": 76,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 76,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 223,
+                "succ": [
+                    {
+                        "id": 77,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 77,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 224,
+                "succ": [
+                    {
+                        "id": 78,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 78,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 225,
+                "succ": [
+                    {
+                        "id": 79,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 79,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 226,
+                "succ": [
+                    {
+                        "id": 80,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 80,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 227,
+                "succ": [
+                    {
+                        "id": 81,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 81,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 228,
+                "succ": [
+                    {
+                        "id": 82,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 82,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 229,
+                "succ": [
+                    {
+                        "id": 83,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 83,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 230,
+                "succ": [
+                    {
+                        "id": 84,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 84,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 231,
+                "succ": [
+                    {
+                        "id": 85,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 85,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 232,
+                "succ": [
+                    {
+                        "id": 86,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 86,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 233,
+                "succ": [
+                    {
+                        "id": 87,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 87,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 234,
+                "succ": [
+                    {
+                        "id": 88,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 88,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 235,
+                "succ": [
+                    {
+                        "id": 89,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 89,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 236,
+                "succ": [
+                    {
+                        "id": 90,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 90,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 237,
+                "succ": [
+                    {
+                        "id": 91,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 91,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 238,
+                "succ": [
+                    {
+                        "id": 92,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 92,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 239,
+                "succ": [
+                    {
+                        "id": 93,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 93,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 240,
+                "succ": [
+                    {
+                        "id": 94,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 94,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_4"
+        ],
+        "score": -4
+    },
+    {
+        "c": [
+            {
+                "id": 241,
+                "succ": [
+                    {
+                        "id": 95,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 95,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_4"
+        ],
+        "score": -4
+    },
+    {
+        "c": [
+            {
+                "id": 242,
+                "succ": [
+                    {
+                        "id": 96,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 96,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_4"
+        ],
+        "score": -4
+    },
+    {
+        "c": [
+            {
+                "id": 243,
+                "succ": [
+                    {
+                        "id": 97,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 97,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_4"
+        ],
+        "score": 4
+    },
+    {
+        "c": [
+            {
+                "id": 244,
+                "succ": [
+                    {
+                        "id": 98,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 98,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_4"
+        ],
+        "score": 4
+    },
+    {
+        "c": [
+            {
+                "id": 245,
+                "succ": [
+                    {
+                        "id": 99,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 99,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_4"
+        ],
+        "score": 4
+    },
+    {
+        "c": [
+            {
+                "id": 246,
+                "succ": [
+                    {
+                        "id": 100,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 100,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_5"
+        ],
+        "score": -5
+    },
+    {
+        "c": [
+            {
+                "id": 247,
+                "succ": [
+                    {
+                        "id": 101,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 101,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_5"
+        ],
+        "score": -5
+    },
+    {
+        "c": [
+            {
+                "id": 248,
+                "succ": [
+                    {
+                        "id": 102,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 102,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_5"
+        ],
+        "score": -5
+    },
+    {
+        "c": [
+            {
+                "id": 249,
+                "succ": [
+                    {
+                        "id": 103,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 103,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_5"
+        ],
+        "score": 5
+    },
+    {
+        "c": [
+            {
+                "id": 250,
+                "succ": [
+                    {
+                        "id": 104,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 104,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_5"
+        ],
+        "score": 5
+    },
+    {
+        "c": [
+            {
+                "id": 251,
+                "succ": [
+                    {
+                        "id": 105,
+                        "prob": "1"
+                    }
+                ]
+            }
+        ],
+        "id": 105,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_5"
+        ],
+        "score": 5
+    }
+]

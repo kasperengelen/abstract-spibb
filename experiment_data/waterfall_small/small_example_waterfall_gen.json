@@ -1,0 +1,10 @@
+{
+    "nWedge": [200, 700],
+    "trajCount": [1, 2, 5, 8, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000],
+    "seed": [1, 2],
+    "abstractionType": [0, 1, 2],
+    "confidence": 0.9,
+    "benchmarkName": "waterfall_small",
+    "trajectoryLength": 50,
+    "discount": 0.99
+}

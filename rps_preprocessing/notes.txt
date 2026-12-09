@@ -1,0 +1,7 @@
+Opening Storm
+docker run --mount type=bind,source=./storm_folder,target=/data -w /opt/storm/build/bin --rm -it --name storm movesrwth/storm:stable
+
+Running Storm-pars
+./storm-pars --mode solutionfunction  --prism /data/rock_paper_scissors_a.prism --io:exportbuild /data/rock_paper_scissors_a.json --build:buildfull
+./storm-pars --mode solutionfunction  --prism /data/rock_paper_scissors_b.prism --io:exportbuild /data/rock_paper_scissors_b.json --build:buildfull
+./storm-pars --mode solutionfunction  --prism /data/rock_paper_scissors_c.prism --io:exportbuild /data/rock_paper_scissors_c.json --build:buildfull

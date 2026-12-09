@@ -1,0 +1,2686 @@
+[
+    {
+        "c": [
+            {
+                "id": 0,
+                "succ": [
+                    {
+                        "id": 1,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 2,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 3,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 1,
+                "succ": [
+                    {
+                        "id": 4,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 5,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 6,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "succ": [
+                    {
+                        "id": 7,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 8,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 9,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 0,
+        "lab": [
+            "init",
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 3,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 17,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 1,
+        "lab": [
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 6,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 19,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 7,
+                "succ": [
+                    {
+                        "id": 14,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 20,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 8,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 21,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 2,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 9,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 22,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 10,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 23,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 11,
+                "succ": [
+                    {
+                        "id": 17,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 24,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 3,
+        "lab": [
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 12,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 22,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 13,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 23,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 14,
+                "succ": [
+                    {
+                        "id": 17,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 24,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 4,
+        "lab": [
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 15,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 16,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 17,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 17,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 5,
+        "lab": [
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 18,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 19,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 19,
+                "succ": [
+                    {
+                        "id": 14,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 20,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 20,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 21,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 6,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 21,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 19,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 22,
+                "succ": [
+                    {
+                        "id": 14,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 20,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 23,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 21,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 7,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 24,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 22,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 25,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 23,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 26,
+                "succ": [
+                    {
+                        "id": 17,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 24,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 8,
+        "lab": [
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 27,
+                "succ": [
+                    {
+                        "id": 10,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 11,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 12,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 28,
+                "succ": [
+                    {
+                        "id": 13,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 14,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 15,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 29,
+                "succ": [
+                    {
+                        "id": 16,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 17,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 18,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 9,
+        "lab": [
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 30,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 31,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 32,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 32,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 10,
+        "lab": [
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 33,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 34,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 35,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 11,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 36,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 37,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 38,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 12,
+        "lab": [
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 39,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 40,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 41,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 13,
+        "lab": [
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 42,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 43,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 44,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 32,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 14,
+        "lab": [
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 45,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 46,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 47,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 15,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 48,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 49,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 50,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 1
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 16,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 51,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 52,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 53,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 0
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": -1
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 17,
+        "lab": [
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 54,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 26,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 27,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 55,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 29,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 0,
+                        "rew": 0
+                    },
+                    {
+                        "id": 30,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 56,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 32,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 33,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 18,
+        "lab": [
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 57,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 40,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 58,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 41,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 59,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 42,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 19,
+        "lab": [
+            "most_recent_rock",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 60,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 40,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 61,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 41,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 62,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 42,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 20,
+        "lab": [
+            "most_recent_paper",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 63,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 34,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 40,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 64,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 35,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 41,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            },
+            {
+                "id": 65,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": -1,
+                        "rew": 1
+                    },
+                    {
+                        "id": 36,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": -2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 42,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": -3,
+                        "rew": -1
+                    }
+                ]
+            }
+        ],
+        "id": 21,
+        "lab": [
+            "most_recent_scissors",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 66,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 43,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 67,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 44,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 68,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pRockAfterRock",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pScissorsAfterRock",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 45,
+                        "prob": "pPaperAfterRock",
+                        "meaning": "playPaper",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 22,
+        "lab": [
+            "most_recent_rock",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 69,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 43,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 70,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 44,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 71,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pRockAfterPaper",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pScissorsAfterPaper",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 45,
+                        "prob": "pPaperAfterPaper",
+                        "meaning": "playPaper",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 23,
+        "lab": [
+            "most_recent_paper",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 72,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 37,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 43,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 73,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 38,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 44,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            },
+            {
+                "id": 74,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "pRockAfterScissors",
+                        "meaning": "playRock",
+                        "score": 1,
+                        "rew": -1
+                    },
+                    {
+                        "id": 39,
+                        "prob": "pScissorsAfterScissors",
+                        "meaning": "playScissors",
+                        "score": 2,
+                        "rew": 0
+                    },
+                    {
+                        "id": 45,
+                        "prob": "pPaperAfterScissors",
+                        "meaning": "playPaper",
+                        "score": 3,
+                        "rew": 1
+                    }
+                ]
+            }
+        ],
+        "id": 24,
+        "lab": [
+            "most_recent_scissors",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 75,
+                "succ": [
+                    {
+                        "id": 25,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 25,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 76,
+                "succ": [
+                    {
+                        "id": 26,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -1,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 26,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 77,
+                "succ": [
+                    {
+                        "id": 27,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 1,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 27,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 78,
+                "succ": [
+                    {
+                        "id": 28,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 1,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 28,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 79,
+                "succ": [
+                    {
+                        "id": 29,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 29,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 80,
+                "succ": [
+                    {
+                        "id": 30,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -1,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 30,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 81,
+                "succ": [
+                    {
+                        "id": 31,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -1,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 31,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_1"
+        ],
+        "score": -1
+    },
+    {
+        "c": [
+            {
+                "id": 82,
+                "succ": [
+                    {
+                        "id": 32,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 1,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 32,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_1"
+        ],
+        "score": 1
+    },
+    {
+        "c": [
+            {
+                "id": 83,
+                "succ": [
+                    {
+                        "id": 33,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 0,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 33,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_0"
+        ],
+        "score": 0
+    },
+    {
+        "c": [
+            {
+                "id": 84,
+                "succ": [
+                    {
+                        "id": 34,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -2,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 34,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 85,
+                "succ": [
+                    {
+                        "id": 35,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -2,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 35,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 86,
+                "succ": [
+                    {
+                        "id": 36,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -2,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 36,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_2"
+        ],
+        "score": -2
+    },
+    {
+        "c": [
+            {
+                "id": 87,
+                "succ": [
+                    {
+                        "id": 37,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 2,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 37,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 88,
+                "succ": [
+                    {
+                        "id": 38,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 2,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 38,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 89,
+                "succ": [
+                    {
+                        "id": 39,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 2,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 39,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_2"
+        ],
+        "score": 2
+    },
+    {
+        "c": [
+            {
+                "id": 90,
+                "succ": [
+                    {
+                        "id": 40,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -3,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 40,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 91,
+                "succ": [
+                    {
+                        "id": 41,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -3,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 41,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 92,
+                "succ": [
+                    {
+                        "id": 42,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": -3,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 42,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_neg_3"
+        ],
+        "score": -3
+    },
+    {
+        "c": [
+            {
+                "id": 93,
+                "succ": [
+                    {
+                        "id": 43,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 3,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 43,
+        "lab": [
+            "deadlock",
+            "most_recent_rock",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 94,
+                "succ": [
+                    {
+                        "id": 44,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 3,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 44,
+        "lab": [
+            "deadlock",
+            "most_recent_paper",
+            "score_3"
+        ],
+        "score": 3
+    },
+    {
+        "c": [
+            {
+                "id": 95,
+                "succ": [
+                    {
+                        "id": 45,
+                        "prob": "1",
+                        "meaning": "selfLoop",
+                        "score": 3,
+                        "rew": 0
+                    }
+                ]
+            }
+        ],
+        "id": 45,
+        "lab": [
+            "deadlock",
+            "most_recent_scissors",
+            "score_3"
+        ],
+        "score": 3
+    }
+]
